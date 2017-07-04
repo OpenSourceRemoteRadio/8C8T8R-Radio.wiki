@@ -15,7 +15,7 @@ Basic building blocks for 8C8T8R and description is as follows
 
 Please refer following table for acronyms.
 
-![acronyms](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/acronyms.jpg)
+![acronyms](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/acronyms.png)
 
 # System Overview
 
@@ -39,15 +39,15 @@ Following figure depicts Downlink 8C8T architecture.
 
 DUC block performs upconversion of baseband signal. DUC is implemented as Lower DUC, Upper DUC stage 1 and Upper DUC Stage 2. Following diagram explains LDUC architecture.
 
-![LDUC](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/lduc.jpg)
+![LDUC](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/lduc.png)
 
 Channel filter is designed so as to operate at either 7.68MSPS/15.36MSPS/ 23.04MSPS/ 30.72MSPS. Channel filter in DUC is 87 tap single rate FIR filter. The data rate at which it operates is at 30.72Msps. The input data is I and Q multiplexed and the data arrives for every 16 clocks of 491.52 MHz clock cycle. Please refer the following diagram for **HDUC Stage 1**
 
-![HDUC Stage 1](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/hduc1.jpg)
+![HDUC Stage 1](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/hduc1.png)
 
 HDUC Stage 2 is depicted below. Channel filter in HDUC Stage 2 has a tap count of 15 whereas tap count for HDUC Stage 1 is 17.
 
-![HDUC Stage 2](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/hduc2.jpg)
+![HDUC Stage 2](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/hduc2.png)
 
 The output of every filter is followed by a Scale block that provides Rounding and saturation along with Gain control.
 
@@ -55,7 +55,7 @@ The output of every filter is followed by a Scale block that provides Rounding a
 
 Complex mixer operates at 122.88MSPS. Complex mixer includes NCO and followed by a summer module.
 
-![Complex Mixer](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/complex_mixer.jpg)
+![Complex Mixer](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/complex_mixer.png)
 
 This function can frequency shift a data stream in a digital up converter, where The Complex Mixer block multiplies a complex input stream by a synchronized complex data stream, sample by sample. Complex Mixer performs element-by-element multiplication on n channels and m frequencies. The incoming base band signal I and Q data is frequency shifted and distributed along the available instantaneous bandwidth.
 
@@ -95,7 +95,7 @@ Real NCO Mixer shifts the Intermediate Frequency(IF) signal into baseband freque
 
 Complex Mixer operates at 122.88MSps. Based on the number of carriers the corresponding number of frequency words are multiplied with the input signal.
 
-![DDC Mixer](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/ddc_mixer.jpg)
+![DDC Mixer](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/ddc_mixer.png)
 
 This function can frequency shift a data stream in a digital down converter by multiplying the received signal by NCO generated frequencies. In the Uplink side, complex mixer does the reverse operation of that done in the downlink side. Here the incoming signal data of different channels will be distributed along the instantaneous bandwidth. Complex Mixer with NCO tuning, frequency shifts the data from all channels to the center frequency and aligns. The Mixer stage output is again down converted by decimating filters and after down conversion, these signals are fed to the channel filter stage.
 
