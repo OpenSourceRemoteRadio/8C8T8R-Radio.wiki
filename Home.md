@@ -6,8 +6,8 @@ The 8C8T8R Radio realizes a complete remote radiohead(RRH) solution for Arria 10
 * Operating Frequency Fmax of 491.52MHz.
 * Number of Antenna carriers are 8 AxC/Per Antenna.
 * Supports 8 Antenna.
-* Supports Femto, Pico and Normal Cell Configuration with maximum Bandwidth of 60MHz.
-* Supports LTE Frequency Band for 5MHz, 10MHz, 15MHz and 20 MHz
+* Supports LTE Frequency Band for 20 MHz
+* Supports Normal Cell Configuration with maximum Bandwidth of 80MHz. (Note - 4 carriers of 20 MHz can be fit in to the 80MHz instantaneous bandwidth and another 4 carriers are overlapped so as to analyze the design for maximum resource usage).
 
 Basic building blocks for 8C8T8R and description is as follows
 
