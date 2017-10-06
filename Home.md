@@ -101,7 +101,7 @@ This function can frequency shift a data stream in a digital down converter by m
 
 ### Down Converter Module
 
-Each carrier recovered from the Mixer undergoes further down conversion in Down Converter & channel filter Module. Digital Down converter has been implemented for all AxC. It down converts the data rate from 491.52Msps to 7.68Msps. Based on the signal bandwidth, option to bypass the subsequent filter stages are provided. A Scaling, round, saturation and Gain block is added after each filter. Downconverter module is implemented as HDDC and LDDC stages. Please refer following block diagrams.
+Each carrier recovered from the Mixer undergoes further down conversion in Down Converter & channel filter Module. Digital Down converter has been implemented for all AxC. It down converts the data rate from 491.52Msps to 30.72Msps. Based on the signal bandwidth, option to bypass the subsequent filter stages are provided. A Scaling, round, saturation and Gain block is added after each filter. Downconverter module is implemented as HDDC and LDDC stages. Please refer following block diagrams.
 
 ### HDDC
 
