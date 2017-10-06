@@ -41,7 +41,7 @@ DUC block performs upconversion of baseband signal. DUC is implemented as Lower 
 
 ![LDUC](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/lduc.png)
 
-Channel filter is designed so as to operate at either 7.68MSPS/15.36MSPS/ 23.04MSPS/ 30.72MSPS. Channel filter in DUC is 87 tap single rate FIR filter. The data rate at which it operates is at 30.72Msps. The input data is I and Q multiplexed and the data arrives for every 16 clocks of 491.52 MHz clock cycle. Please refer the following diagram for **HDUC Stage 1**
+Channel filter is designed so as to operate at 30.72MSPS. Channel filter in DUC is 87 tap single rate FIR filter. The data rate at which it operates is at 30.72Msps. The input data is I and Q multiplexed and the data arrives for every 16 clocks of 491.52 MHz clock cycle. Please refer the following diagram for **HDUC Stage 1**
 
 ![HDUC Stage 1](https://github.com/OpenSourceRemoteRadio/8C8T8R-Radio/blob/master/doc/images/hduc1.png)
 
